@@ -1,4 +1,15 @@
 # Typescript SDK for Endless
+<!-- update 1 -->
+<!-- update 1 -->
+<!-- update 1 -->
+<!-- update 1 -->
+<!-- update 1 -->
+<!-- update 1 -->
+<!-- update 1 -->
+<!-- update 1 -->
+<!-- update 1 -->
+<!-- update 1 -->
+<!-- update 1 -->
 
 ### Reference Docs
  1. For SDK documentation, check out the [TypeScript SDK documentation](https://docs.endless.link/endless/devbuild/build/endless-sdks/typescript-sdk/)
